@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "scenario_label": "DEMO · SIMULATED DATA",
+  "export_kind": "Fictional review-state examples",
+  "money_unit": "integer cents",
+  "exported_at": "2026-11-18T10:30:00Z",
+  "records": [
+    {
+      "case_id": "NS-041",
+      "scenario_label": "DEMO · SIMULATED DATA",
+      "account": "Alder Quay Services",
+      "team": "North Annex / Packing",
+      "worker_ref": "W-17",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-15"
+      },
+      "shift": {
+        "scheduled_start": "2026-11-04T22:00:00Z",
+        "scheduled_end": "2026-11-05T06:00:00Z",
+        "clock_in": "2026-11-04T22:00:00Z",
+        "clock_out": "2026-11-05T06:00:00Z",
+        "timezone": "UTC"
+      },
+      "sources": [
+        {
+          "id": "S-041",
+          "type": "approved_schedule",
+          "date": "2026-11-03",
+          "version": null,
+          "excerpt": "North Annex packing, R-17. Approved shift runs from 2026-11-04T22:00:00Z until 2026-11-05T06:00:00Z."
+        },
+        {
+          "id": "C-041",
+          "type": "clock_events",
+          "date": "2026-11-05",
+          "version": null,
+          "excerpt": "Badge B-17. In 2026-11-04T22:00:00Z; out 2026-11-05T06:00:00Z."
+        },
+        {
+          "id": "P-041",
+          "type": "posted_payroll_line",
+          "date": "2026-11-16",
+          "version": null,
+          "excerpt": "P-17, USD 16.00 posted night premium. 8 h at USD 2.00/h, tagged AG-07 v1."
+        },
+        {
+          "id": "M-17",
+          "type": "reviewed_identity_map",
+          "date": "2026-11-02",
+          "version": null,
+          "excerpt": "R-17, B-17 and P-17 correspond to fictional W-17 at North Annex."
+        },
+        {
+          "id": "AG-07-v1",
+          "type": "approved_agreement",
+          "date": "2026-10-01",
+          "version": "v1",
+          "excerpt": "Section 4.2, night premium USD 2.00/h through 31 Oct 2026."
+        },
+        {
+          "id": "AG-07-v2",
+          "type": "approved_agreement",
+          "date": "2026-11-01",
+          "version": "v2",
+          "excerpt": "For North Annex packing shifts beginning at 22:00 UTC, apply the night premium to all eligible hours. Use the rate in effect on the shift start date. Rate USD 3.00/h."
+        },
+        {
+          "id": "CR-041",
+          "type": "controls_review",
+          "date": "2026-11-17",
+          "version": null,
+          "excerpt": "Dev Moss confirmed v2, eight eligible hours, no unpaid break and no approved exception for this shift."
+        }
+      ],
+      "rule": {
+        "id": "AG-07-v2",
+        "clause": "4.2",
+        "effective_from": "2026-11-01",
+        "rate_cents_per_hour": 300,
+        "date_basis": "shift_start",
+        "currency": "USD"
+      },
+      "match_basis": "Reviewed worker mapping, North Annex site, shift start and payroll period.",
+      "eligible_hours": 8,
+      "currency": "USD",
+      "posted_premium": 1600,
+      "expected_premium": 2400,
+      "variance": 800,
+      "proposed_finding": "Payroll used v1 on a shift covered by v2.",
+      "gap": null,
+      "reviewer": "Ari Vale",
+      "decision": "confirmed_for_pack",
+      "history": [
+        {
+          "at": "2026-11-17T09:00:00Z",
+          "actor": "Demo queue",
+          "event": "awaiting_reviewer"
+        },
+        {
+          "at": "2026-11-18T10:15:00Z",
+          "actor": "Ari Vale",
+          "event": "confirmed_for_pack"
+        }
+      ],
+      "next_action": "Controls manager reviews the example pack for payroll handoff.",
+      "export_status": "exported_confirmed_example",
+      "payroll_change": false
+    },
+    {
+      "case_id": "NS-042",
+      "scenario_label": "DEMO · SIMULATED DATA",
+      "account": "Alder Quay Services",
+      "team": "North Annex / Packing",
+      "worker_ref": "W-17",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-15"
+      },
+      "shift": {
+        "scheduled_start": "2026-11-06T22:00:00Z",
+        "scheduled_end": "2026-11-07T06:00:00Z",
+        "clock_in": "2026-11-06T22:00:00Z",
+        "clock_out": null,
+        "timezone": "UTC"
+      },
+      "sources": [
+        {
+          "id": "S-042",
+          "type": "approved_schedule",
+          "date": "2026-11-05",
+          "version": null,
+          "excerpt": "North Annex packing, R-17. Approved shift runs from 2026-11-06T22:00:00Z until 2026-11-07T06:00:00Z."
+        },
+        {
+          "id": "C-042",
+          "type": "clock_events",
+          "date": "2026-11-07",
+          "version": null,
+          "excerpt": "Badge B-17. In 2026-11-06T22:00:00Z; clock-out missing."
+        },
+        {
+          "id": "P-042",
+          "type": "posted_payroll_line",
+          "date": "2026-11-16",
+          "version": null,
+          "excerpt": "P-17, USD 16.00 posted night premium. Worked hours remain unverified."
+        },
+        {
+          "id": "M-17",
+          "type": "reviewed_identity_map",
+          "date": "2026-11-02",
+          "version": null,
+          "excerpt": "R-17, B-17 and P-17 correspond to fictional W-17 at North Annex."
+        },
+        {
+          "id": "AG-07-v1",
+          "type": "approved_agreement",
+          "date": "2026-10-01",
+          "version": "v1",
+          "excerpt": "Section 4.2, night premium USD 2.00/h through 31 Oct 2026."
+        },
+        {
+          "id": "AG-07-v2",
+          "type": "approved_agreement",
+          "date": "2026-11-01",
+          "version": "v2",
+          "excerpt": "For North Annex packing shifts beginning at 22:00 UTC, apply the night premium to all eligible hours. Use the rate in effect on the shift start date. Rate USD 3.00/h."
+        }
+      ],
+      "rule": {
+        "id": "AG-07-v2",
+        "clause": "4.2",
+        "effective_from": "2026-11-01",
+        "rate_cents_per_hour": 300,
+        "date_basis": "shift_start",
+        "currency": "USD"
+      },
+      "match_basis": "Reviewed worker mapping, North Annex site, shift start and payroll period.",
+      "eligible_hours": null,
+      "currency": "USD",
+      "posted_premium": 1600,
+      "expected_premium": null,
+      "variance": null,
+      "proposed_finding": "Possible premium discrepancy. Worked duration cannot be established.",
+      "gap": "C-042 has no clock-out. Timekeeping must obtain an authorized end-time record.",
+      "reviewer": "Ari Vale",
+      "decision": "left_open",
+      "history": [
+        {
+          "at": "2026-11-17T09:00:00Z",
+          "actor": "Demo queue",
+          "event": "awaiting_reviewer"
+        },
+        {
+          "at": "2026-11-18T10:15:00Z",
+          "actor": "Ari Vale",
+          "event": "left_open"
+        }
+      ],
+      "next_action": "Sol Reed, timekeeping specialist, to obtain the missing clock-out.",
+      "export_status": "exported_open_example",
+      "payroll_change": false
+    }
+  ]
+}
