@@ -120,7 +120,7 @@ export function Demo() {
           </div>
           <div className="excerpt">
             <small className="eyebrow">
-              <Glyph name="agreement"/>{s.type.replaceAll("_", " ")} · {s.date}
+              <Glyph name="agreement"/>{s.type.replaceAll("_", " ")} · {new Intl.DateTimeFormat("cs-CZ", { timeZone: "UTC" }).format(new Date(s.date))}
             </small>
             <h3>{s.id}</h3>
             <p>{s.excerpt}</p>

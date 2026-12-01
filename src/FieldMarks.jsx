@@ -26,7 +26,7 @@ export function Instrument({kind}) {
     <figcaption><Glyph name={kind}/><b>{legends[kind]}</b></figcaption>
     {kind === "premium" && <><Track label="Posted" value="16 Kč" percent={67} brass/><Track label="Expected" value="24 Kč" percent={100}/></>}
     {kind === "reconcile" && <><Track label="Roster" value="8 h" percent={100}/><Track label="Clock" value="8 h" percent={100}/></>}
-    {kind === "agreement" && <div className="rate-strip"><div>01 Oct<strong>2 Kč / h</strong></div><div>01 Nov<strong>3 Kč / h</strong></div></div>}
+    {kind === "agreement" && <div className="rate-strip"><div>1. 10.<strong>2 Kč / h</strong></div><div>1. 11.<strong>3 Kč / h</strong></div></div>}
     {kind === "time" && <div className="rate-strip"><div>Clock-in<strong>22:00</strong></div><div>Clock-out<strong>Missing</strong></div></div>}
     {["pack","pilot","pricing"].includes(kind) && <div className="field-stages">{({pack:["Sources","Rule","Decision"],pilot:["Period 1","Period 2","Period 3"],pricing:["Employees","Policies"]})[kind].map(t=><span key={t}><i/>{t}</span>)}</div>}
     <small>{({agreement:"AG-07 · Clause 4.2",reconcile:"S-041 / C-041 · 22:00–06:00 UTC",premium:"NS-041 · Eight eligible hours",pack:"NS-041 · Reviewer decision required",time:"C-042 · End time unresolved",pilot:"One team · One premium rule",pricing:"Annual employer or provider license"})[kind]}</small>
