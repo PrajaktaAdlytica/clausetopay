@@ -11,7 +11,7 @@ export const products = [
     output: "A verified rule version",
     proof: "AG-07 · §4.2",
     detail:
-      "Version 1 covered October at $2 an hour. Version 2 took effect on 1 November at $3. A controls manager confirms the cited clause before a reviewer uses the rate.",
+      "Version 1 covered October at 2 Kč an hour. Version 2 took effect on 1 November at 3 Kč. A controls manager confirms the cited clause before a reviewer uses the rate.",
   },
   {
     slug: "shift-reconciliation",
@@ -37,9 +37,9 @@ export const products = [
       "Compare the posted premium with a calculation under the reviewed agreement.",
     input: "Linked shift and approved rule",
     output: "An adjudicated comparison",
-    proof: "8 h × $3.00 = $24.00",
+    proof: "8 h × 3,00 Kč = 24,00 Kč",
     detail:
-      "Eight eligible hours produced a $16 posted premium. Under the November rule the same hours produce $24. Open the clause and check exceptions before recording the finding.",
+      "Eight eligible hours produced a 16 Kč posted premium. Under the November rule the same hours produce 24 Kč. Open the clause and check exceptions before recording the finding.",
   },
   {
     slug: "payroll-correction-pack",
@@ -74,7 +74,7 @@ export const steps = [
   [
     "Agreement version",
     "One date changes the rate.",
-    "Payroll cites the October rate. Clause 4.2 assigns the rate in effect on the shift start date. On 4 November that rate was $3 an hour.",
+    "Payroll cites the October rate. Clause 4.2 assigns the rate in effect on the shift start date. On 4 November that rate was 3 Kč an hour.",
     "AG-07 v2 · Effective 1 Nov",
     "agreement",
   ],
@@ -121,6 +121,6 @@ export const faq = [
   ],
   [
     "How is the evaluation priced?",
-    "The pilot receives a separate quote after discovery. The proposed annual license is a $54,000 hypothesis based on employee population and policies.",
+    "The pilot receives a separate quote after discovery. The proposed annual license is a 54 000 CZK hypothesis based on employee population and policies.",
   ],
 ];

@@ -1465,3 +1465,14 @@ body, header, main > section, .subhero, .hero-scene, .meg { background-image: va
   .end > div {max-width:88%}
   .end::before {inset:13% 0 0 50%;opacity:.46}
 }
+
+.funding-notice {display:flex;align-items:baseline;justify-content:center;gap:8px 16px;flex-wrap:wrap;background:#e6eadc;color:#173e34;border-bottom:1px solid #adb59d;padding:9px var(--pad);font-size:13px;line-height:1.5}
+.funding-notice time {font-variant-numeric:tabular-nums;font-weight:700}
+.funding-notice a,.press-article a {text-decoration:underline;text-underline-offset:3px}
+.company-contact {font:inherit;font-size:14px;line-height:1.65;margin:15px 0}
+.press-article {display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:5vw;align-items:start}
+.press-article h1 {font-size:clamp(42px,5vw,76px)}
+.press-article h2 {margin-top:32px;font-size:32px}
+.press-article p {margin:18px 0}
+.press-article img {width:100%;mix-blend-mode:multiply}
+@media(max-width:799px){.funding-notice{justify-content:flex-start;gap:3px 10px}.press-article{display:flex;flex-direction:column}.press-article img{max-width:420px}}

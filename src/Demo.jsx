@@ -96,7 +96,7 @@ export function Demo() {
         <p>
           {missing
             ? "Actual worked duration is unknown."
-            : "Posted: 8 h × $2.00. Reviewed: 8 h × $3.00. All amounts are premium only."}
+            : "Posted: 8 h × 2,00 Kč. Reviewed: 8 h × 3,00 Kč. All amounts are premium only."}
         </p>
       </div>
       <div className="casebody">
@@ -167,10 +167,10 @@ export function Demo() {
       </div>
       <details className="history" open>
         <summary>Decision history</summary>
-        <p>17 Nov 2026 · Assigned to {r.reviewer}</p>
+        <p>17. 11. 2026 · Assigned to {r.reviewer}</p>
         {history.map((h, i) => (
           <p key={i}>
-            {new Date(h.at).toLocaleString()} · {h.actor} ·{" "}
+            {new Date(h.at).toLocaleString("cs-CZ", { timeZone: "Europe/Prague" })} · {h.actor} ·{" "}
             {h.event.replaceAll("_", " ")}
           </p>
         ))}

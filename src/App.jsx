@@ -1,3 +1,4 @@
+import { FundingNotice, PressArticle, pressPath } from "./Press";
 import { Glyph, Instrument } from "./FieldMarks";
 import React, { useEffect } from "react";
 import { Home, Story, Pricing, Cases } from "./Home";
@@ -169,6 +170,7 @@ function Results() {
   );
 }
 function Page({ path }) {
+  if (path === pressPath || path === "/news") return <PressArticle />;
   if (path === "/") return <Home />;
   if (path === "/demo/account") return <Account />;
   if (["/demo", "/demo/cases/NS-041", "/demo/cases/NS-042"].includes(path))
@@ -275,6 +277,7 @@ export function App() {
     <>
       <Header />
       <main id="main">
+        <FundingNotice article={path === pressPath || path === "/news"} />
         <Page path={path} />
       </main>
       <Footer />

@@ -1,3 +1,4 @@
+import { CompanyContact } from "./Press";
 import React, { useState } from "react";
 import { Pic, download, track } from "./ui";
 import { products } from "./data";
@@ -33,10 +34,11 @@ export function Intake({ mode }) {
               ? "Share a walkthrough question, partner inquiry or feedback."
               : "Choose a product and the question you want to explore with a payroll reviewer."}
         </p>
+        {contact && <CompanyContact />}
         <Pic art={pilot ? "premium" : "pack"} />
         {pilot && (
           <div className="source">
-            Pilot quote pending · Annual license hypothesis $54,000
+            Pilot quote pending · Annual license hypothesis 54 000 CZK
           </div>
         )}
       </div>

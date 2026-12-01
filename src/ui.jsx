@@ -1,3 +1,4 @@
+import { CompanyContact, pressPath } from "./Press";
 import { Glyph, Instrument } from "./FieldMarks";
 import React, { useEffect, useState, useRef } from "react";
 import { products } from "./data";
@@ -130,6 +131,7 @@ export function Footer() {
       "Company",
       ["About", "/about"],
       ["Contact", "/contact"],
+      ["News", pressPath],
       ["Privacy", "/privacy"],
       ["Sources", "/sources"],
     ],
@@ -144,7 +146,7 @@ export function Footer() {
   return (
     <footer id="footer">
       <div className="footerinner">
-        <Brand inverse />
+        <div><Brand inverse /><CompanyContact /></div>
         <div className="footgroups">
           {groups.map(([g, ...links]) => (
             <div key={g}>

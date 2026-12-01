@@ -43,7 +43,7 @@ export function Hero() {
       </div>
       <div className="hero-meta">
         <span>North Annex · Packing team</span>
-        <span>04–05 Nov 2026</span>
+        <span>4.–5. 11. 2026</span>
       </div>
       <a href="#review" className="scrollhint">
         Follow the evidence ↓
@@ -55,9 +55,9 @@ export function Stats({ pending = false }) {
   return (
     <div className="stats">
       {[
-        ["Posted", "$16"],
-        ["Reviewed", pending ? "—" : "$24"],
-        ["Difference", pending ? "—" : "+$8"],
+        ["Posted", "16 Kč"],
+        ["Reviewed", pending ? "—" : "24 Kč"],
+        ["Difference", pending ? "—" : "+8 Kč"],
       ].map(([k, v]) => (
         <div key={k}>
           <small>{k}</small>
@@ -196,7 +196,7 @@ export function Pricing() {
         <article data-reveal="right">
           <small className="eyebrow">Proposed annual license</small>
           <h3>
-            $54,000 <small>/ year</small>
+            54 000 CZK <small>/ year</small>
           </h3>
           <p>
             Employer or payroll-provider license, scoped by employee population

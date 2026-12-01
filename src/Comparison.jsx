@@ -32,7 +32,7 @@ export function Comparison() {
           <span>Posted payroll premium</span>
           <div className="barrow">
             <div className="bar posted" />
-            <b>$16</b>
+            <b>16 Kč</b>
           </div>
           <span>Agreement version {version}</span>
           <div className="barrow">
@@ -40,11 +40,11 @@ export function Comparison() {
               className="bar calculated"
               style={{ width: version === 2 ? "75%" : "50%" }}
             />
-            <b>${version === 2 ? "24" : "16"}</b>
+            <b>{version === 2 ? "24" : "16"} Kč</b>
           </div>
           <div className="charttotal" aria-live="polite">
-            <span>8 hours × ${version === 2 ? "3" : "2"}.00</span>
-            <strong>{version === 2 ? "+$8.00" : "$0.00"}</strong>
+            <span>8 hours × {version === 2 ? "3" : "2"},00 Kč</span>
+            <strong>{version === 2 ? "+8,00 Kč" : "0,00 Kč"}</strong>
           </div>
         </div>
       </div>

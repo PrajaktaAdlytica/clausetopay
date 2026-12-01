@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "scenario_label": "DEMO · SIMULATED DATA",
   "export_kind": "Fictional review-state examples",
-  "money_unit": "integer cents",
+  "money_unit": "integer minor units (haléře)",
   "exported_at": "2026-11-18T10:30:00Z",
   "records": [
     {
@@ -42,7 +42,7 @@
           "type": "posted_payroll_line",
           "date": "2026-11-16",
           "version": null,
-          "excerpt": "P-17, USD 16.00 posted night premium. 8 h at USD 2.00/h, tagged AG-07 v1."
+          "excerpt": "P-17, CZK 16.00 posted night premium. 8 h at CZK 2.00/h, tagged AG-07 v1."
         },
         {
           "id": "M-17",
@@ -56,14 +56,14 @@
           "type": "approved_agreement",
           "date": "2026-10-01",
           "version": "v1",
-          "excerpt": "Section 4.2, night premium USD 2.00/h through 31 Oct 2026."
+          "excerpt": "Section 4.2, night premium CZK 2.00/h through 31 Oct 2026."
         },
         {
           "id": "AG-07-v2",
           "type": "approved_agreement",
           "date": "2026-11-01",
           "version": "v2",
-          "excerpt": "For North Annex packing shifts beginning at 22:00 UTC, apply the night premium to all eligible hours. Use the rate in effect on the shift start date. Rate USD 3.00/h."
+          "excerpt": "For North Annex packing shifts beginning at 22:00 UTC, apply the night premium to all eligible hours. Use the rate in effect on the shift start date. Rate CZK 3.00/h."
         },
         {
           "id": "CR-041",
@@ -79,11 +79,11 @@
         "effective_from": "2026-11-01",
         "rate_cents_per_hour": 300,
         "date_basis": "shift_start",
-        "currency": "USD"
+        "currency": "CZK"
       },
       "match_basis": "Reviewed worker mapping, North Annex site, shift start and payroll period.",
       "eligible_hours": 8,
-      "currency": "USD",
+      "currency": "CZK",
       "posted_premium": 1600,
       "expected_premium": 2400,
       "variance": 800,
@@ -144,7 +144,7 @@
           "type": "posted_payroll_line",
           "date": "2026-11-16",
           "version": null,
-          "excerpt": "P-17, USD 16.00 posted night premium. Worked hours remain unverified."
+          "excerpt": "P-17, CZK 16.00 posted night premium. Worked hours remain unverified."
         },
         {
           "id": "M-17",
@@ -158,14 +158,14 @@
           "type": "approved_agreement",
           "date": "2026-10-01",
           "version": "v1",
-          "excerpt": "Section 4.2, night premium USD 2.00/h through 31 Oct 2026."
+          "excerpt": "Section 4.2, night premium CZK 2.00/h through 31 Oct 2026."
         },
         {
           "id": "AG-07-v2",
           "type": "approved_agreement",
           "date": "2026-11-01",
           "version": "v2",
-          "excerpt": "For North Annex packing shifts beginning at 22:00 UTC, apply the night premium to all eligible hours. Use the rate in effect on the shift start date. Rate USD 3.00/h."
+          "excerpt": "For North Annex packing shifts beginning at 22:00 UTC, apply the night premium to all eligible hours. Use the rate in effect on the shift start date. Rate CZK 3.00/h."
         }
       ],
       "rule": {
@@ -174,11 +174,11 @@
         "effective_from": "2026-11-01",
         "rate_cents_per_hour": 300,
         "date_basis": "shift_start",
-        "currency": "USD"
+        "currency": "CZK"
       },
       "match_basis": "Reviewed worker mapping, North Annex site, shift start and payroll period.",
       "eligible_hours": null,
-      "currency": "USD",
+      "currency": "CZK",
       "posted_premium": 1600,
       "expected_premium": null,
       "variance": null,
