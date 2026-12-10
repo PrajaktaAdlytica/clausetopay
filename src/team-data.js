@@ -8,7 +8,7 @@ export const people = [
     "role": "Founder · Payroll Product",
     "bio": "Shapes the review of shift and pay discrepancies before the payroll team closes a run.",
     "focus": "Defines how unresolved discrepancies are flagged and what the reviewer needs before a correction moves forward.",
-    "image": "/team-portraits/profile-1.webp"
+    "image": "/assets/team/portrait-1.webp"
   },
   {
     "id": "profile-2",
@@ -16,7 +16,7 @@ export const people = [
     "role": "Engineering Lead",
     "bio": "Connects scheduler, time-clock and payroll exports while keeping the source records visible.",
     "focus": "Designs the link between the payroll calculation, the governing rule and the original shift records.",
-    "image": "/team-portraits/profile-2.webp"
+    "image": "/assets/team/portrait-2.webp"
   },
   {
     "id": "profile-3",

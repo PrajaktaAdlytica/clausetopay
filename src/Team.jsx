@@ -1,79 +1,72 @@
-import React, { useEffect, useRef } from "react";
-import { country, company, introduction, people } from "./team-data.js";
+import React, { useEffect } from "react";
+import { introduction, people } from "./team-data.js";
 import "./team.css";
 
 const teamHref = "/team/";
-const notice = "Fictional team profiles and AI-generated portraits for this concept.";
+const headline = "The people behind payroll review.";
+const notice = "The team profiles and portraits are illustrative.";
 
 function Portrait({ image }) {
   return (
-    <span className="portfolio-team-photo">
+    <div className="portrait">
       <img src={image} alt="" width="384" height="480" loading="lazy" decoding="async" />
-    </span>
+    </div>
   );
 }
 
 export function TeamHome() {
   return (
-    <section className="portfolio-team portfolio-team-home" id="meet-the-team" aria-labelledby="team-home-title">
-      <div className="portfolio-team-inner">
-        <header className="portfolio-team-head">
-          <div>
-            <h2 id="team-home-title">Meet the team</h2>
-            <p className="portfolio-team-note">{notice}</p>
-          </div>
-          <a className="portfolio-team-link" href={teamHref}>
-            View the Team page <span className="portfolio-team-arrow" aria-hidden="true">↗</span>
-          </a>
-        </header>
-        <ul className="portfolio-team-list" role="list">
+    <div className="portfolio-team clause">
+      <section className="layout home" id="meet-the-team" aria-labelledby="team-home-title">
+        <div className="heading">
+          <p className="location">Vysočina Region, Czechia</p>
+          <h2 id="team-home-title">{headline}</h2>
+          <p className="intro">{introduction}</p>
+          <a className="jump" href={teamHref}>Meet the team <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="people">
           {people.map(person => (
-            <li key={person.id}>
-              <a className="portfolio-team-card" href={teamHref + "#" + person.id}>
-                <Portrait image={person.image} />
-                <span>
-                  <strong>{person.name}</strong>
-                  <span className="portfolio-team-role">{person.role}</span>
-                </span>
-                <span className="portfolio-team-arrow" aria-hidden="true">↗</span>
-              </a>
-            </li>
+            <a key={person.id} className="person" href={teamHref + "#" + person.id}>
+              <Portrait image={person.image} />
+              <div className="identity">
+                <h3>{person.name}</h3>
+                <p className="role">{person.role}</p>
+              </div>
+              <span className="person-arrow" aria-hidden="true">↗</span>
+            </a>
           ))}
-        </ul>
-      </div>
-    </section>
+        </div>
+      </section>
+    </div>
   );
 }
 
 export function TeamPage({ activeId = window.location.hash.slice(1) }) {
-  const profiles = useRef(null);
   useEffect(() => {
     if (!activeId) return;
-    const profile = [...profiles.current.children].find(item => item.id === activeId);
-    if (!profile) return;
-    profile.focus({ preventScroll: true });
-    profile.scrollIntoView({ block: "start", behavior: "instant" });
+    const profile = document.getElementById(activeId);
+    profile?.focus({ preventScroll: true });
+    profile?.scrollIntoView({ block: "start", behavior: "instant" });
   }, [activeId]);
 
   return (
-    <section className="portfolio-team portfolio-team-page" aria-labelledby="team-page-title">
-      <div className="portfolio-team-inner">
-        <header className="portfolio-team-title">
-          <p className="portfolio-team-country">{country}</p>
-          <h1 id="team-page-title">The {company} team</h1>
-          <p>{introduction}</p>
-          <p className="portfolio-team-note">{notice}</p>
-        </header>
-        <div ref={profiles}>
+    <div className="portfolio-team clause">
+      <section className="layout team" aria-labelledby="team-page-title">
+        <div className="heading">
+          <p className="location">Vysočina Region, Czechia</p>
+          <h1 id="team-page-title">{headline}</h1>
+          <p className="intro">{introduction}</p>
+          <a className="jump" href="/#meet-the-team"><span aria-hidden="true">←</span> Homepage section</a>
+        </div>
+        <div className="people">
           {people.map(person => (
-            <article key={person.id} id={person.id} className="portfolio-team-profile"
-              aria-labelledby={person.id + "-name"} tabIndex={-1}>
+            <article key={person.id} id={person.id} className="person" tabIndex={-1}>
               <Portrait image={person.image} />
-              <div>
-                <h2 id={person.id + "-name"}>{person.name}</h2>
-                <p className="portfolio-team-role">{person.role}</p>
-                <p className="portfolio-team-bio">{person.bio}</p>
-                <details open={person.id === activeId ? true : undefined}>
+              <div className="identity">
+                <h2>{person.name}</h2>
+                <p className="role">{person.role}</p>
+                <p className="bio">{person.bio}</p>
+                <details>
                   <summary>What {person.name.split(" ")[0]} works on</summary>
                   <p>{person.focus}</p>
                 </details>
@@ -81,7 +74,8 @@ export function TeamPage({ activeId = window.location.hash.slice(1) }) {
             </article>
           ))}
         </div>
-      </div>
-    </section>
+        <p className="notice">{notice}</p>
+      </section>
+    </div>
   );
 }
