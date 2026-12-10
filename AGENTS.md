@@ -15,3 +15,5 @@ Use ClauseToPay as the company name. Pair explanatory cards with labelled, anima
 Use section-specific paper textures. Keep hover styling off the homepage FAQ and scorecard, and use the correction-pack illustration as background artwork in the closing evaluation CTA.
 
 Use the selected Punch Clock identity from public/brand across all brands and favicons.
+
+Keep compact portrait frames in the homepage team section and larger, still compact frames on the Team page. Pair hover feedback with keyboard focus, leave profile actions visible on touch, honor reduced motion, and keep the fictional team disclosure visible.

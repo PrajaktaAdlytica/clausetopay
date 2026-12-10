@@ -93,6 +93,7 @@ export function Header() {
             <a href="/platform"><Glyph name="platform"/>Platform</a>
             <a href="/solutions"><Glyph name="solutions"/>Use cases</a>
             <a href="/pricing"><Glyph name="pricing"/>Pricing</a>
+            <a href="/team/">Team</a>
             <a className="signin" href="/sign-in">
               <Glyph name="signin"/>Sign in
             </a>
@@ -130,6 +131,7 @@ export function Footer() {
     [
       "Company",
       ["About", "/about"],
+      ["Team", "/team/"],
       ["Contact", "/contact"],
       ["News", pressPath],
       ["Privacy", "/privacy"],

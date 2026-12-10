@@ -1,3 +1,4 @@
+import { TeamPage } from "./Team.jsx";
 import { FundingNotice, PressArticle, pressPath } from "./Press";
 import { Glyph, Instrument } from "./FieldMarks";
 import React, { useEffect } from "react";
@@ -170,6 +171,7 @@ function Results() {
   );
 }
 function Page({ path }) {
+  if (path === "/team") return <TeamPage />;
   if (path === pressPath || path === "/news") return <PressArticle />;
   if (path === "/") return <Home />;
   if (path === "/demo/account") return <Account />;

@@ -1,3 +1,4 @@
+import { TeamHome } from "./Team.jsx";
 import { Glyph, Instrument } from "./FieldMarks";
 import { Opening } from "./Opening";
 import { Comparison } from "./Comparison";
@@ -303,6 +304,7 @@ export function Home() {
           ))}
         </div>
       </section>
+      <TeamHome />
       <End />
     </>
   );
