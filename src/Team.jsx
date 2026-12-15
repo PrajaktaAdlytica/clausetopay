@@ -4,7 +4,6 @@ import "./team.css";
 
 const teamHref = "/team/";
 const headline = "The people behind payroll review.";
-const notice = "The team profiles and portraits are illustrative.";
 
 function Portrait({ image }) {
   return (
@@ -74,7 +73,6 @@ export function TeamPage({ activeId = window.location.hash.slice(1) }) {
             </article>
           ))}
         </div>
-        <p className="notice">{notice}</p>
       </section>
     </div>
   );
